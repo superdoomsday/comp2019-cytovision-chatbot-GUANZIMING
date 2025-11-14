@@ -1,5 +1,7 @@
+# 一些常见的问题和分成5个部分的问题(General / Products / Pricing / Troubleshooting / Contact)
 flows:
 
+  # --- General ---
   general_question1:
     description: "Give a brief description on digital pathology"
     steps:
@@ -19,8 +21,136 @@ flows:
     description: "Explain whether the user data is safe when using digital pathology systems"
     steps:
       - action: utter_answer_general4
-      
+
   general_question5:
     description: "Explain whether digital slides can be shared with colleagues or external partners"
     steps:
       - action: utter_answer_general5
+  general_question6:
+    description: "Tell me why I should choose your service?"
+    steps:
+      - action: utter_answer_general6
+
+
+  # --- Products & Services ---
+  products_question1:
+    description: "List the main features of the product/platform"
+    steps:
+      - action: utter_answer_products1
+
+  products_question2:
+    description: "Explain AI-assisted screening capabilities"
+    steps:
+      - action: utter_answer_products2
+
+  products_question3:
+    description: "Clarify customization and module options"
+    steps:
+      - action: utter_answer_products3
+
+  products_question4:
+    description: "What services can your company provide for me?"
+    steps:
+      - action: utter_answer_products4
+
+  products_question5:
+    description: "Describe training and onboarding services"
+    steps:
+      - action: utter_answer_products5
+
+  products_question6:
+    description: "Which regions does Cytovision cover?"
+    steps:
+      - action: utter_answer_products6
+
+  # --- Pricing ---
+  pricing_question1:
+    description: "Describe the pricing model and main billing factors"
+    #描述定价模式及主要计费因素
+    steps:
+      - action: utter_answer_pricing1
+
+  pricing_question2:
+    description: "Does the pricing include expert consultation services?"
+    #定价是否包含专家咨询服务？
+    steps:
+      - action: utter_answer_pricing2
+
+  pricing_question3:
+    description: "Explain discounts for long-term contracts or volume pricing"
+    steps:
+      - action: utter_answer_pricing3
+
+  pricing_question4:
+    description: "Describe how additional users or modules are billed"
+    steps:
+      - action: utter_answer_pricing4
+
+  pricing_question5:
+    description: "List accepted payment methods and invoicing options"
+    steps:
+      - action: utter_answer_pricing5
+
+
+  # --- Troubleshooting ---
+  troubleshooting_question1:
+    description: "What to do if user forgets password or cannot log in"
+    #用户忘记密码或无法登录时该怎么办
+    steps:
+      - action: utter_answer_troubleshoot1
+
+  troubleshooting_question2:
+    description: "What if the digital slice upload fails?"
+    #如果数字切片上传失败怎么办？
+    steps:
+      - action: utter_answer_troubleshoot2
+
+  troubleshooting_question3:
+    description: "How to report data inconsistencies or errors"
+    #如何报告数据不一致或错误
+    steps:
+      - action: utter_answer_troubleshoot3
+
+  troubleshooting_question4:
+    description: "What should I do if the system issues a security alert or an abnormal login?"
+    #系统出现安全告警或异常登录怎样处理？
+    steps:
+      - action: utter_answer_troubleshoot4
+
+  troubleshooting_question5:
+    description: "What should I do if the slide loading gets stuck in the 'loading' state for an extended period?"
+    #切片加载卡在 “正在加载”状态很久怎么办？
+    steps:
+      - action: utter_answer_troubleshoot5
+
+
+  # --- Contact Us ---
+  contact_question1:
+    description: "How to reach support (email/phone)"
+    #如何联系支持（电子邮件/电话）
+    steps:
+      - action: utter_answer_contact1
+
+  contact_question2:
+    description: "What is your official website?"
+    #你们的官方网站是什么？
+    steps:
+      - action: utter_answer_contact2
+
+  contact_question3:
+    description: "How do we request a demonstration or consultation service?"
+    #如何申请演示或咨询服务？
+
+    steps:
+      - action: utter_answer_contact3
+
+  contact_question4:
+    description: "I noticed you don't have a dedicated customer support phone number. Can you resolve this?"
+    #我注意到贵公司没有专用的客户支持电话号码。能否解决这个问题？
+    steps:
+      - action: utter_answer_contact4
+
+  contact_question5:
+    description: "Where is your company located?"
+    steps:
+      - action: utter_answer_contact5

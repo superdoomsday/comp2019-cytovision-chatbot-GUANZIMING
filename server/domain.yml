@@ -24,17 +24,111 @@ responses:
           Suggested AI Response:
 
   # FAQ Answers - General
+# domain.yml (responses)
+  # --- General ---
   utter_answer_general1:
-    - text: "Digital pathology uses slide scanners to create high-resolution images."
-
+    - text: "Digital pathology uses slide scanners to create high-resolution whole-slide images, which enable remote viewing, annotation and digital analysis of histology slides."
+#数字病理学利用切片扫描仪生成高分辨率的全切片图像，从而实现对组织学切片的远程查看、标注和数字化分析。
   utter_answer_general2:
-    - text: "Whole slide imaging converts glass slides into digital images viewable on a computer."
-
+    - text: "Whole slide imaging (WSI) digitizes entire glass slides at high resolution for pathology workflows. Digital microscopy often refers to single-field digital captures or live microscope feeds — WSI is designed for clinical review and archiving of full slides."
+#全切片成像（WSI）技术通过高分辨率扫描将整个玻璃载玻片数字化，用于病理学工作流程。数字显微镜通常指单视野数字采集或实时显微镜影像——而WSI专为临床全切片阅片与归档而设计。
   utter_answer_general3:
-    - text: "Digital slides can be viewed on any modern computer with a stable internet connection."
-
+    - text: "No special client is required for basic viewing: modern browsers on a desktop or laptop can view slides. For optimal performance, a stable broadband connection and a display with decent resolution are recommended; some advanced features may require browser/WebGL support or a small helper app for very large images."
+#基本浏览无需专用客户端：台式机或笔记本电脑上的现代浏览器即可查看幻灯片。为获得最佳性能，建议使用稳定的宽带连接和分辨率较高的显示设备；部分高级功能可能需要浏览器/WebGL支持，或需借助小型辅助应用处理超大图像。
   utter_answer_general4:
-    - text: "Systems generally use encrypted storage and secure data transfer. Access is controlled through authenticated accounts and permissions, ensuring that only authorized users can view or download files."
-
+    - text: "Yes. The platform uses encrypted storage and transport (TLS) and enforces authenticated access controls and role-based permissions so only authorized users can view or export patient images and reports."
+#是的。该平台采用加密存储和传输（TLS），并强制执行身份验证访问控制和基于角色的权限管理，确保仅授权用户可查看或导出患者影像及报告。
   utter_answer_general5:
-    - text: "Yes. Digital slides can be shared securely through the platform using links or access permissions."
+    - text: "Yes. Slides and cases can be securely shared via managed access links or by inviting colleagues with controlled permissions; sharing is audited so you can track access."
+#是的。幻灯片和案例可通过受控访问链接安全共享，或邀请具有受限权限的同事；共享过程受审计监控，因此您可以追踪访问记录。
+
+  utter_answer_general6:
+    - text: "Cytovision offers fast, high-precision digital pathology solutions that support remote access and expert consultations, making it suitable for institutions requiring flexible and reliable services."
+#因为 Cytovision 提供快速、高精度的数字病理解决方案，支持远程访问和专家会诊，适合需要灵活而可靠服务的机构
+  # --- Products & Services ---
+
+  utter_answer_products1:
+    - text: "Key features include whole-slide image upload and management, case assignment and workflow tracking, AI-assisted pre-screening, collaborative annotation and report generation, and export/APIs for integrations."
+#主要功能包括：整张切片图像上传与管理、病例分配与工作流程追踪、AI辅助预筛查、协作式标注与报告生成，以及用于集成的导出/API接口。
+
+  utter_answer_products2:
+    - text: "Our AI modules provide automated pre-screening to flag regions of interest and prioritize cases. AI outputs are shown as overlays for pathologist review and are designed to assist, not replace, clinical judgment."
+#我们的AI模块提供自动化预筛查功能，用于标记感兴趣区域并优先处理病例。AI输出结果以叠加层形式呈现供病理学家审阅，旨在辅助而非替代临床判断。
+
+  utter_answer_products3:
+    - text: "The system is modular: you can enable core viewing, AI-assisted triage, reporting, or add custom modules. We offer professional services to tailor workflows, UI labels, and data fields to your institutional needs."
+#该系统采用模块化设计：您可启用核心查看功能、AI辅助分诊、报告生成，或添加自定义模块。我们提供专业服务，可根据机构需求定制工作流程、用户界面标签及数据字段。
+
+  utter_answer_products4:
+    - text: "Our company provides whole-slice scanning, high-resolution image generation, platform management, and remote consultation services suitable for both laboratory and hospital settings."
+      #本公司提供全切片扫描、高分辨率图像生成、平台管理及远程咨询服务，适用于实验室和医院环境。
+
+  utter_answer_products5:
+    - text: "We provide onboarding training, documentation and hands-on sessions. Training packages include user role training (pathologists, lab techs, admins) and optional on-site support for initial deployment."
+#我们提供入职培训、文档资料和实践操作课程。培训方案包含用户角色培训（病理医师、实验室技术员、管理员）以及可选的初期部署现场支持服务。
+
+  utter_answer_products6:
+    - text: "Our services are accessible remotely via the internet, so theoretically we can cover clients worldwide who require remote digital pathology."
+
+  #我们的服务可经互联网远程访问，因此理论上可覆盖全球需要远程数字病理的客户。
+  # --- Pricing ---
+  utter_answer_pricing1:
+    - text: "The On-Demand model typically entails charging based on usage (such as per scan or consultation), rather than fixed, long-term, large-value contracts."
+#“On-Demand” 模式通常意味着按使用量（如每张扫描／会诊次数）收费，而非固定长期大额合同。
+
+  utter_answer_pricing2:
+    - text: "Consultation services are usually considered a value-added service, and it is necessary to confirm whether they are included and how they are charged when quoting."
+      #会诊服务通常属于增值模块，需要在报价时确认是否包含以及如何计费。
+
+  utter_answer_pricing3:
+    - text: "Volume discounts and contract term discounts are available for multi-year agreements and high throughput customers. Speak to our sales team for detailed tiered pricing."
+#对于多年期协议和高吞吐量客户，我们提供批量折扣和合同期限折扣。请联系我们的销售团队了解详细的阶梯式定价方案。
+
+  utter_answer_pricing4:
+    - text: "Additional users or modules are typically billed pro rata. You may upgrade your plan at any time; billing adjustments are applied from the upgrade date or next billing cycle based on your contract."
+#额外用户或模块通常按比例计费。您可随时升级套餐；根据合同约定，费用调整将从升级日期或下个计费周期开始生效。
+
+  utter_answer_pricing5:
+    - text: "We accept bank transfer and corporate credit card payments. Invoicing on monthly or annual cycles is available for enterprise customers; payment terms are defined in the contract."
+#我们接受银行转账和公司信用卡付款。企业客户可选择按月或按年周期开具发票；付款条款详见合同约定。
+  # --- Troubleshooting ---
+
+  utter_answer_troubleshoot1:
+    - text: "Use the 'Forgot password' link on the login page to reset your password. If you cannot reset or you no longer have access to the registered email, contact support with your organization details."
+#请使用登录页面上的“忘记密码”链接重置密码。若无法重置密码或已无法访问注册邮箱，请联系支持团队并提供您的组织信息。
+
+  utter_answer_troubleshoot2:
+    - text: "Check your network connection, file format (whether the slices conform to the platform's supported formats), and size limits; if the problem persists, please contact Cytovision support and provide the upload error information."
+    #检查网络连接、文件格式（切片是否符合平台支持格式）和大小限制；如仍失败，请联系 Cytovision 支持并提供上传错误信息
+
+  utter_answer_troubleshoot3:
+    - text: "If you see data discrepancies, please capture screenshots, the case or slide ID, and the steps to reproduce. Submit these via the support portal or email so our team can triage and correct any issues."
+#若发现数据差异，请截取屏幕截图，记录案例或幻灯片ID，并附上复现步骤。通过支持门户或电子邮件提交这些信息，以便我们的团队进行分诊并修正问题。
+
+  utter_answer_troubleshoot4:
+    - text: "Immediately notify the Cytovision security team, providing the time of the incident, IP address, account details, and suspend related access to ensure data security."
+    #立即通知 Cytovision 安全团队，提供异常时间、IP、账户详情，并暂停相关访问以确保数据安全。
+
+  utter_answer_troubleshoot5:
+    - text: "This may be due to extremely large image files or unstable network connections. You may try refreshing the page, switching browsers, clearing your cache, or contacting support to provide details of the file size and your network/mobile environment."
+    #可能因图像文件极大或网络不稳定。可尝试刷新页面、换浏览器、清缓存或联系支持提供文件大小与网络手机环境。
+  # --- Contact Us ---
+  utter_answer_contact1:
+    - text: "Our contact email address is research@mycytovision.com, which you can find on our official website. Our website does not publish a specific phone number."
+    #我们的联系邮箱地址为 research@mycytovision.com，您可在我们的官方网站上找到该信息。我们的网站未公布具体电话号码。
+
+  utter_answer_contact2:
+    - text: "Our official website is:https://mycytovision.com/"
+#我们的官方网站是：https://mycytovision.com/
+
+  utter_answer_contact3:
+    - text: "You can click the Contact Us button in the upper right corner of our website, which will redirect you to the bottom of the page. Alternatively, you can scroll down directly and fill in your information."
+    #您可点击网站右上角的"联系我们"按钮，系统将自动跳转至页面底部。您也可以直接向下滚动页面并填写相关信息。
+
+  utter_answer_contact4:
+    - text: "That's right, our official website does not yet publish a specific phone number; we suggest you contact us first via email or the website form, or request a dedicated support hotline during business negotiations."
+      #没错，我们的官网尚未公开具体电话；建议您通过邮箱或官网表单先联系，或在商务洽谈时索取专用支持热线。
+
+  utter_answer_contact5:
+    - text: "Our headquarters are located in Bukit Jilil, Kuala Lumpur, Malaysia, at Unit 1-8-01, Aurora Sovo, Jalan Persiaran Jalil 1, 57000 Bukit Jilil, Kuala Lumpur."
+      #我们的总部在马来西亚吉隆坡 Bukit Jilil 区，地址为 Unit 1-8-01, Aurora Sovo, Jalan Persiaran Jalil 1, 57000 Bukit Jilil, Kuala Lumpur.
