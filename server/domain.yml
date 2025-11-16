@@ -48,8 +48,8 @@ responses:
   # --- Products & Services ---
 
   utter_answer_products1:
-    - text: "Key features include whole-slide image upload and management, case assignment and workflow tracking, AI-assisted pre-screening, collaborative annotation and report generation, and export/APIs for integrations."
-#主要功能包括：整张切片图像上传与管理、病例分配与工作流程追踪、AI辅助预筛查、协作式标注与报告生成，以及用于集成的导出/API接口。
+    - text: "Our company provides the EnvisionPath web browser platform, which allows users to view high-resolution full-image content directly in their browser without the need for specialized software."
+      #我们公司提供 “EnvisionPath” 网络浏览器平台，用户可以直接在浏览器中查看高分辨率整片图像，无需专门软件。
 
   utter_answer_products2:
     - text: "Our AI modules provide automated pre-screening to flag regions of interest and prioritize cases. AI outputs are shown as overlays for pathologist review and are designed to assist, not replace, clinical judgment."
@@ -60,17 +60,18 @@ responses:
 #该系统采用模块化设计：您可启用核心查看功能、AI辅助分诊、报告生成，或添加自定义模块。我们提供专业服务，可根据机构需求定制工作流程、用户界面标签及数据字段。
 
   utter_answer_products4:
-    - text: "Our company provides whole-slice scanning, high-resolution image generation, platform management, and remote consultation services suitable for both laboratory and hospital settings."
-      #本公司提供全切片扫描、高分辨率图像生成、平台管理及远程咨询服务，适用于实验室和医院环境。
+    - text: "Yes, the EnvisionPath platform integrates AI-driven tools (such as zooming automation) and can be used for more complex image analysis and diagnostic support in the future."
+#是的，EnvisionPath 平台集成了 AI 驱动工具（zooming automation 等），未来还可以用于更复杂的图像分析与诊断支持。
 
   utter_answer_products5:
-    - text: "We provide onboarding training, documentation and hands-on sessions. Training packages include user role training (pathologists, lab techs, admins) and optional on-site support for initial deployment."
-#我们提供入职培训、文档资料和实践操作课程。培训方案包含用户角色培训（病理医师、实验室技术员、管理员）以及可选的初期部署现场支持服务。
+    - text: "Our company provides services including digital scanning of slides, high-resolution image management, remote browsing, annotation tools, expert collaborative consultation, and an (anytime, anywhere) platform accessible via a browser."
+    #我们公司提供包括玻片数字化扫描、高分辨率图像管理、远程浏览、注释工具、专家协作会诊、以及通过浏览器访问的“随时随地”平台。
 
   utter_answer_products6:
     - text: "Our services are accessible remotely via the internet, so theoretically we can cover clients worldwide who require remote digital pathology."
+#我们的服务可经互联网远程访问，因此理论上可覆盖全球需要远程数字病理的客户。
 
-  #我们的服务可经互联网远程访问，因此理论上可覆盖全球需要远程数字病理的客户。
+
   # --- Pricing ---
   utter_answer_pricing1:
     - text: "The On-Demand model typically entails charging based on usage (such as per scan or consultation), rather than fixed, long-term, large-value contracts."
@@ -89,8 +90,8 @@ responses:
 #额外用户或模块通常按比例计费。您可随时升级套餐；根据合同约定，费用调整将从升级日期或下个计费周期开始生效。
 
   utter_answer_pricing5:
-    - text: "We accept bank transfer and corporate credit card payments. Invoicing on monthly or annual cycles is available for enterprise customers; payment terms are defined in the contract."
-#我们接受银行转账和公司信用卡付款。企业客户可选择按月或按年周期开具发票；付款条款详见合同约定。
+    - text: "We accept most bank transfers and corporate credit card payments. Corporate clients can choose to have invoices issued monthly or annually; payment terms are detailed in the contract."
+#我们接受大多数银行转账和公司信用卡付款。企业客户可选择按月或按年周期开具发票；付款条款详见合同约定。
   # --- Troubleshooting ---
 
   utter_answer_troubleshoot1:

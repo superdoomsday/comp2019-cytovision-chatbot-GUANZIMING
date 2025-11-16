@@ -34,7 +34,8 @@ flows:
 
   # --- Products & Services ---
   products_question1:
-    description: "List the main features of the product/platform"
+    description: "What kind of digital slice viewing platform does your company provide?"
+    #贵公司提供何种数字切片浏览平台？
     steps:
       - action: utter_answer_products1
 
@@ -49,17 +50,20 @@ flows:
       - action: utter_answer_products3
 
   products_question4:
-    description: "What services can your company provide for me?"
+    description: "Does Cytovision have AI tools to assist in image analysis?"
+    #Cytovision 是否有 AI 工具用来辅助图像分析？
     steps:
       - action: utter_answer_products4
 
   products_question5:
-    description: "Describe training and onboarding services"
+    description: "What services does your company primarily provide?"
+    #贵公司主要提供哪些服务？
     steps:
       - action: utter_answer_products5
 
   products_question6:
     description: "Which regions does Cytovision cover?"
+    #Cytovision覆盖哪些地区？
     steps:
       - action: utter_answer_products6
 
@@ -78,16 +82,19 @@ flows:
 
   pricing_question3:
     description: "Explain discounts for long-term contracts or volume pricing"
+#解释长期合同或批量采购的折扣政策
     steps:
       - action: utter_answer_pricing3
 
   pricing_question4:
     description: "Describe how additional users or modules are billed"
+    #描述如何对额外用户或模块进行计费
     steps:
       - action: utter_answer_pricing4
 
   pricing_question5:
-    description: "List accepted payment methods and invoicing options"
+    description: "What payment methods does your company accept?"
+    #贵公司接受哪些付款方式？
     steps:
       - action: utter_answer_pricing5
 
